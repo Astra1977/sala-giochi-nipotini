@@ -26,6 +26,31 @@ function render(id){
     best:(key,value)=>{saveBest(key,value);saveScore(key,value)},score:key=>Math.max(record(key),gameProgress(key).score)
   });
   play.dataset.game=id;
+  if(id==='christmas'){
+    const frame=document.createElement('iframe');
+    frame.title=current.name;
+    frame.tabIndex=0;
+    frame.allow="fullscreen 'none'";
+    ctx.listen(frame,'load',()=>{
+      const doc=frame.contentDocument;
+      if(!doc?.getElementById('scene')){
+        play.textContent='Gioco non disponibile. Torna alla Home.';
+        back.focus();
+        return;
+      }
+      // During play Escape belongs to the game's pause dialog.
+      ctx.listen(doc,'keydown',e=>{
+        if(e.key==='Escape' && doc.getElementById('play').getClientRects().length){
+          e.preventDefault();
+          closeGame();
+        }
+      });
+      back.focus();
+    });
+    frame.src='./assets/christmas-2026/missione-regali.html';
+    play.append(frame);
+    return;
+  }
   if(registry[id]){
     const progress=gameProgress(id),stage=Math.min(progress.completed+1,selectedStages[id]||progress.completed+1,5);
     ctx.stage=Math.max(1,stage);
@@ -110,6 +135,7 @@ function renderHome(){
   }
   renderCollection();
 }
+document.getElementById('christmas').onclick=()=>openGame('christmas','Babbo Natale – Missione Regali');
 back.onclick=closeGame;
 restart.onclick=()=>{if(current){const id=current.id;reset();render(id);restart.focus()}};
 document.querySelectorAll('.homeNav [data-go]').forEach(b=>b.onclick=()=>openGame(b.dataset.go,b.textContent));

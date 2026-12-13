@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="title">
+<title id="title">Christmas Special 2026 — Babbo Natale – Missione Regali</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#131848"/><stop offset="1" stop-color="#008b9b"/></linearGradient>
+ <linearGradient id="red" x2=".3" y2="1"><stop stop-color="#ff594c"/><stop offset="1" stop-color="#be123e"/></linearGradient>
+ <pattern id="snow" width="132" height="114" patternUnits="userSpaceOnUse" fill="#befaff">
+ <circle cx="23" cy="21" r="3"/><circle cx="112" cy="78" r="2"/><circle cx="59" cy="99" r="4"/>
+ <path d="M75 26l3 10 10 3-10 3-3 10-3-10-10-3 10-3Z"/></pattern>
+ <clipPath id="frame"><rect x="6" y="6" width="948" height="408" rx="50"/></clipPath>
+ <path id="pine" d="M0 0l-30 65h13l-35 60h20l-40 70H72l-40-70h20L17 65h13Z"/>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="420" fill="url(#sky)"/>
+<rect width="960" height="420" fill="url(#snow)" opacity=".55"/>
+<circle cx="768" cy="190" r="158" fill="#ffdf90"/>
+<g fill="#064566"><use href="#pine" transform="translate(49 224)"/><use href="#pine" transform="translate(905 177) scale(1.3)"/><use href="#pine" transform="translate(534 245) scale(.8)"/></g>
+<path fill="#b3ebf7" d="M0 360Q170 306 436 368T960 319V420H0Z"/>
+<path fill="white" d="M0 391Q310 415 577 354T960 370V420H0Z"/>
+<g font-family="DejaVu Sans,sans-serif" font-weight="900" text-anchor="middle" fill="#fff">
+<rect x="57" y="57" width="493" height="58" rx="29" fill="#c91d42" stroke="#ffda77" stroke-width="4"/>
+<text x="304" y="96" font-size="30" textLength="450" lengthAdjust="spacingAndGlyphs">CHRISTMAS SPECIAL 2026</text>
+<g transform="rotate(-3 305 230)" stroke="#101c47" stroke-width="13" paint-order="stroke" stroke-linejoin="round">
+<text x="305" y="196" font-size="65" textLength="520" lengthAdjust="spacingAndGlyphs">BABBO NATALE</text>
+<text x="305" y="264" font-size="76" fill="#ffdb60">MISSIONE</text>
+<text x="305" y="346" font-size="100" fill="#ffdb60">REGALI</text>
+</g></g>
+<g stroke="#281e45" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path fill="url(#red)" d="M590 430Q601 291 731 282Q863 270 910 430Z"/>
+<path fill="#fff" d="M625 178Q575 210 610 244Q581 300 650 316Q659 348 725 366Q875 327 842 247Q880 195 819 166Z"/>
+<rect x="627" y="130" width="202" height="132" rx="63" fill="#ffbd89"/>
+<path fill="url(#red)" d="M622 156Q679 -56 851 64L897 133Q838 97 830 166Z"/>
+<circle fill="white" cx="893" cy="135" r="31"/>
+<path fill="#fff" d="M620 135Q726 105 837 141Q868 158 837 189Q733 156 620 182Q591 161 620 135Z"/>
+<path fill="none" d="M663 211q12-22 24 0m80 0q12-22 24 0"/>
+<circle cx="655" cy="231" r="12" fill="#ff7973" stroke="none"/><circle cx="799" cy="231" r="12" fill="#ff7973" stroke="none"/>
+<path fill="#b82747" d="M694 260Q728 340 763 260Z"/>
+<path fill="white" d="M726 230C671 204 674 266 630 248Q654 301 726 266Q800 301 825 248C780 266 780 204 726 230Z"/>
+<ellipse cx="727" cy="229" rx="24" ry="17" fill="#ff8167"/>
+<g transform="translate(822 302) rotate(12)">
+<path fill="#ffcc43" d="M47 24Q-20 -34 9 -42Q35 -50 47 24Q65 -55 95 -35Q117 -13 47 24Z"/>
+<rect width="114" height="110" rx="9" fill="#13c59b"/><rect x="-7" width="128" height="32" rx="6" fill="#57e5bc"/>
+<path fill="#ffdc58" d="M40 0h29v110H40Z"/>
+</g></g></g>
+<rect x="6" y="6" width="948" height="408" rx="50" stroke="#ffda79" stroke-width="10" fill="none"/>
+</svg>
